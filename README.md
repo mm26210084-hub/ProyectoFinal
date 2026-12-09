@@ -1,4 +1,4 @@
-[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mm26210084-hub/MMP2)
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mm26210084-hub/ProyectoFinal)
 
 # Proyecto Final — Análisis Matemático y Biológico de un Sistema de EDO Identificado mediante Regresión Simbólica
 
