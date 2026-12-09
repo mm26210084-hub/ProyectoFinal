@@ -1,0 +1,18 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: 'Proyecto Final: Modelado Matemático'
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Jesus Rene
+    family-names: Correa Martinez
+    email: m26210084@tectijuana.edu.mx
+    affiliation: TecNM / IT Tijuana
+repository-code: 'https://github.com/mm26210084-hub/ProyectoFinal/tree/main'
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-12-09'
